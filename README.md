@@ -1,6 +1,5 @@
 # How to add this overlay to your Gentoo system
 
-
 ```
 eselect repository enable gentoo-zh
 emaint sync
